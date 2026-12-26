@@ -1,0 +1,20 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Bambu Studio & slicer project files
+bambu-output/
+*.3mf
+
+# Private, reference & non-repo projects
+models/seabed-school-project/
+**/reference/
+*.secrets.json
+
+# Personal agent config
+.agents/
+AGENTS.md
+
+# macOS
+.DS_Store
